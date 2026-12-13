@@ -330,6 +330,9 @@ footer {
   .navbar{
     margin: 0;
   }
+  .nav-p{
+    gap: 13px;
+  }
   .links ul{
     margin-left: 35px;
     gap: 20px;
